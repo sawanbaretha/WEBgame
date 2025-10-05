@@ -1,0 +1,438 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    height: 50px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(123, 25, 27);
+      color: white;
+z-index: 1000;
+position: fixed;
+padding-bottom: 0px;
+
+
+}
+
+.logo{
+    margin-left: 20px;
+}
+.logo img {
+    margin-top: 20px;
+    filter: invert(1);
+    
+    height: 20px;                
+}
+.logo p{
+    margin-top: 5px;
+    font-size: small;
+}
+.menu{
+    backdrop-filter: blur(50px);
+    display: flex;
+    gap: 28px;
+    font-size: 20px;
+    margin: auto;
+}
+.menu :hover{
+     transform: translateY(-5px);
+    text-decoration: underline;
+}
+.account{
+
+    margin-right: 22px;
+    
+}
+.account button{
+    background-color: rgb(194, 196, 191);
+    border-radius: 4px 4px 4px 4px ; 
+    border: none;
+   
+}
+.account button:hover{
+     transform: translateY(-5px);
+    background-color: rgb(234, 14, 14);
+}
+
+.hero{
+    position: relative;
+    width: 100vw;
+    height: 720px;
+    background-image: url(game\ photo.jpg);
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.hero2{
+    background-image: url(controller.jpg);
+     position: relative;
+    width: 100vw;
+    height: 720px;
+        background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(94, 5, 5);
+}
+
+
+.hero-content {
+    text-align: center;             
+    background-color: rgba(134, 45, 45, 0.7); 
+    padding: 40px 70px;              
+    border-radius: 10px;       
+   
+}
+.hero-content2{
+   text-align: center;             
+    background-color: rgba(247, 243, 243, 0.7); 
+    padding: 40px 70px;              
+    border-radius: 10px;   
+border-style: double;
+}
+
+.hero-content button{
+    background-color: rgb(194, 196, 191);
+    border-radius: 4px 4px 4px 4px ; 
+    border: none;
+   
+}
+.hero-content button:hover{
+     transform: translateY(-5px);
+    background-color: rgb(234, 14, 14);
+}
+
+.hero-content2 button{
+    background-color: rgb(194, 196, 191);
+    border-radius: 4px 4px 4px 4px ; 
+    border: none;
+   
+}
+.hero-content2 button:hover{
+     transform: translateY(-5px);
+    background-color: rgb(234, 14, 14);
+}
+
+
+
+
+
+.categories {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr); 
+    gap: 20px;
+    padding: 20px;
+    background-color: #e3e6e6; 
+}
+
+.category-card {
+    background-color: white;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 2px 6px rgba(151, 8, 8, 1);
+    transition: transform 0.3s;
+}
+
+.category-card:hover {
+    transform: translateY(-5px); 
+    background-color: #78202f;    
+}
+
+.category-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; 
+    border-radius: 8px;
+}
+
+.category-card h2 {
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.category-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: #007185; 
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.category-card a:hover {
+    text-decoration: underline;
+      
+}
+.featured {
+    padding: 30px;
+    background-color: #fff;
+    
+}
+.categories_text
+{margin-top: 20px;
+    font-size: 24px;
+    
+    color: #111;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 2px 6px rgba(151, 8, 8, 1);
+   
+}
+
+.featured h2 {
+margin-top: auto;
+    font-size: 24px;
+    
+    color: #111;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 2px 6px rgba(151, 8, 8, 1);
+   
+}
+
+
+.product-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr); /* 4 products in a row */
+    gap: 20px;
+}
+
+
+.product-card {
+    padding: 15px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 2px 6px rgba(151, 8, 8, 1);
+    transition: transform 0.3s;
+}
+
+.product-card:hover {
+    transform: translateY(-5px); 
+    background-color: #6e1b29;
+}
+
+.product-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+
+.product-card h3 {
+    font-size: 18px;
+    margin: 10px 0;
+}
+
+.price {
+    font-size: 16px;
+    font-weight: bold;
+    color: #B12704; 
+}
+
+.old-price {
+    text-decoration: line-through;
+    font-size: 14px;
+    color: gray;
+    margin-left: 5px;
+}
+
+.product-card button {
+    margin-top: 10px;
+    padding: 10px 15px;
+    border: none;
+    
+    font-size: 14px;
+    border-radius: 5px;
+      background-color: rgb(194, 196, 191);
+  
+}
+
+.product-card button:hover {
+    transform: translateY(-5px);
+    background-color: rgb(234, 14, 14);
+}
+footer {
+  background-color: rgb(138, 67, 68);
+  color: white;
+  margin-top: 40px;
+}
+
+.back-to-top {
+  background: rgb(123, 25, 27);
+  text-align: center;
+  padding: 10px;
+}
+
+.back-to-top a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.footer-links {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 40px 80px;
+}
+
+.footer-links .column h3 {
+  margin-bottom: 10px;
+  font-size: 16px;
+}
+
+.footer-links .column a {
+  display: block;
+  color: #ddd;
+  text-decoration: none;
+  margin: 5px 0;
+}
+
+.footer-links .column a:hover {
+  text-decoration: underline;
+}
+
+.footer-bottom {
+  border-top: 1px solid #3a4553;
+  text-align: center;
+  padding: 20px;
+}
+
+.footer-bottom img {
+  height: 30px;
+  margin-bottom: 10px;
+
+}
+.freegame{
+    background-image: url(cartoon.jpg);
+    background-repeat: no-repeat;
+   background-size:cover;
+    background-position: right;
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 20px;
+}
+.freegameheading{
+ margin-top: 10px;
+    font-size: 12px;
+    margin-right: 10px;
+    margin-left: 10px;
+    color: #111;
+    padding: 5px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 2px 6px rgba(151, 8, 8, 1);
+
+}
+.gamecard{
+    margin-left: 20px;
+    width: 420px;
+    max-width: 95vw;
+    height: 180;
+    display: flex;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 4px 4px 4px rgba(134, 45, 45, 0.9);
+    
+    background-color: white; 
+
+    
+    transition: transforms 220ms ease, box-shadow 220ms ease;
+    
+    }
+
+    .gamecard:hover{
+        transform: translate(-8px);
+        
+    }
+    .gamephoto{
+        flex: 1 1 100%;
+        min-width: auto;
+    }
+    .gamephoto img{
+        width: 100%;
+        height: 100%;
+        display: block;
+        object-fit: cover;
+        object-position: center;
+    }
+    .game_content{
+       
+          background-color: rgb(194, 196, 191, 0.3);
+        font-weight: 700;
+        padding-left: 20px;
+        
+    }
+    
+ .game_content button{
+    background-color: rgb(194, 196, 191);
+    border-radius: 4px 4px 4px 4px ; 
+    border: none;
+   
+   
+}
+.game_content button:hover{
+     transform: translateY(-5px);
+    background-color: rgb(234, 14, 14);
+}
+
+
+.game-list-container {
+  width: 100%;
+  max-width: 500px;
+}
+
+.heading {
+ margin-top: 20px;
+    font-size: 24px;
+    margin-left: 20px;
+    color: #111;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 1px 2px 6px rgba(151, 8, 8, 1);
+}
+
+
+.game-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.game-list li a {
+  text-decoration: none;
+  color: #0e0e0ecc;
+  font-size: 1.2rem;
+  padding: 12px 16px;
+  border: 1px solid #1e2a38;
+  border-radius: 8px;
+  background: #edeeef;
+  transition: all 0.25s ease;
+  display: block;
+}
+
+
+.game-list li a:hover,
+.game-list li a:focus {
+  background: rgb(123, 25, 27);
+  color: #fff;
+  border-color: transparent;
+  transform: translateY(-2px);
+}
+
